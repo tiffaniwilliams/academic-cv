@@ -15,3 +15,6 @@
 .quick-downloads > * {
   margin: 0 !important;
 }
+.quick-downloads-label {
+  font-weight: 600;
+}
