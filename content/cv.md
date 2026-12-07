@@ -9,7 +9,7 @@ show_date: false
 
 <div class="quick-downloads">
 <span class="quick-downloads-label">Downloads:</span>
-{{< button url="/uploads/Tiffani_Williams_Leadership_Summary.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}Leadership Summary (PDF){{< /button >}}
+{{< button url="/uploads/Tiffani_Williams_Leadership_Summary.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}Leadership Summary (1-page PDF){{< /button >}}
 {{< button url="/uploads/Tiffani_Williams_CV.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}CV (PDF){{< /button >}}
 </div>
 
