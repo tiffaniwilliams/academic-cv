@@ -7,7 +7,7 @@ reading_time: false
 show_date: false
 ---
 
-**Download:** [Leadership Summary (PDF)](/uploads/Tiffani_Williams_Leadership_Summary.pdf) · [CV (PDF)](/uploads/Tiffani_Williams_CV.pdf)
+{{< button url="/uploads/Tiffani_Williams_Leadership_Summary.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}Leadership Summary (PDF){{< /button >}} {{< button url="/uploads/Tiffani_Williams_CV.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}CV (PDF){{< /button >}}
 
 ## Short Biography
 
