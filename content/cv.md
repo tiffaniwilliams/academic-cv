@@ -33,7 +33,7 @@ Tiffani holds a Ph.D. in Computer Science from the University of Central Florida
 
 At Illinois, she has served as the Siebel School's Associate Director of Broadening Participation in Computing and a Dean's Fellow in the Grainger College of Engineering. She has advised four Ph.D. students to completion and mentored undergraduate researchers and iCAN capstone projects.
 
-Her many teaching honors include the Association of Former Students Distinguished Achievement Award in Teaching (College Level) at Texas A&M (2016). Her other honors include an Alfred P. Sloan Postdoctoral Fellowship in Computational Biology (2002), an Edward, Frances, and Shirley Daniels Fellowship at the Radcliffe Institute for Advanced Study (2004), a Denice Denton Emerging Leader ABIE Award (2011), and the Grainger College of Engineering's Award for Sustained Excellence in Diversity, Equity, and Inclusion at Illinois (2024).
+Her honors include an Alfred P. Sloan Postdoctoral Fellowship in Computational Biology (2002), an Edward, Frances, and Shirley Daniels Fellowship at the Radcliffe Institute for Advanced Study (2004), a Denice Denton Emerging Leader ABIE Award (2011), and the Grainger College of Engineering's Award for Sustained Excellence in Diversity, Equity, and Inclusion at Illinois (2024). Among her many teaching honors is the Association of Former Students Distinguished Achievement Award in Teaching (College Level) at Texas A&M (2016).
 
 </div>
 
