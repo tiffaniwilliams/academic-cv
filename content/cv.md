@@ -7,7 +7,10 @@ reading_time: false
 show_date: false
 ---
 
-{{< button url="/uploads/Tiffani_Williams_Leadership_Summary.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}Leadership Summary (PDF){{< /button >}} {{< button url="/uploads/Tiffani_Williams_CV.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}CV (PDF){{< /button >}}
+<div class="quick-downloads">
+{{< button url="/uploads/Tiffani_Williams_Leadership_Summary.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}Leadership Summary (PDF){{< /button >}}
+{{< button url="/uploads/Tiffani_Williams_CV.pdf" new_tab="true" icon="hero/arrow-down-tray" >}}CV (PDF){{< /button >}}
+</div>
 
 ## Short Biography
 

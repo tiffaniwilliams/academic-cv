@@ -3,3 +3,15 @@
   font-size: 1.0rem;
   line-height: 1.7;
 }
+
+/* Side-by-side download buttons at the top of the Bio & CV page */
+.quick-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 0.5rem 0 1.5rem;
+}
+.quick-downloads > * {
+  margin: 0 !important;
+}
